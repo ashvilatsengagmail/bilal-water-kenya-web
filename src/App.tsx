@@ -8,13 +8,8 @@ import NotFound from "./pages/NotFound";
 
 const queryClient = new QueryClient();
 
-// Auto-detect basename for GitHub Pages project pages (works for user and project pages)
-const baseName = import.meta.env.DEV
-  ? "/"
-  : (() => {
-      const segments = window.location.pathname.split("/").filter(Boolean);
-      return segments.length ? `/${segments[0]}` : "/";
-    })();
+// Use Vite base URL for routing (works for GitHub Pages and dev)
+const baseName = import.meta.env.BASE_URL;
 
 const App = () => (
   <QueryClientProvider client={queryClient}>
