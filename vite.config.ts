@@ -4,7 +4,9 @@ import path from "path";
 import { componentTagger } from "lovable-tagger";
 
 export default defineConfig(({ mode }) => ({
-  base: "/bilal-water-kenya-web/",
+  // Relative asset URLs work both on Lovable's root-hosted preview and
+  // GitHub Pages under /bilal-water-kenya-web/.
+  base: "./",
   server: {
     host: "::",
     port: 8080,
