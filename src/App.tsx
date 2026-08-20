@@ -8,8 +8,11 @@ import NotFound from "./pages/NotFound";
 
 const queryClient = new QueryClient();
 
-// Use Vite base URL for routing (works for GitHub Pages and dev)
-const baseName = import.meta.env.BASE_URL;
+// GitHub Pages serves this project from a repository subpath, while the
+// Lovable preview and published site serve it from the domain root.
+const baseName = window.location.hostname.endsWith("github.io")
+  ? "/bilal-water-kenya-web"
+  : "/";
 
 const App = () => (
   <QueryClientProvider client={queryClient}>
