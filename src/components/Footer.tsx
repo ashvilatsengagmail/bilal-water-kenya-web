@@ -44,7 +44,7 @@ const Footer = () => {
         
         <div className="border-t border-gray-600 mt-8 pt-8">
           <div className="flex flex-col items-center justify-center gap-4">
-            <p className="text-gray-400 text-center">&copy; 2025 Bilal Water Drilling Co. All rights reserved.</p>
+            <p className="text-gray-400 text-center">&copy; 2026 Bilal Water Drilling Co. All rights reserved.</p>
             <div className="flex items-center gap-4">
               <a 
                 href="https://www.tiktok.com/@bilalwaterdrillingltd" 
