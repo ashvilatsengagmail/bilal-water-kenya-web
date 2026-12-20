@@ -17,14 +17,6 @@ import {
   SelectTrigger,
   SelectValue,
 } from "@/components/ui/select";
-import {
-  Phone,
-  Mail,
-  MapPin,
-  MessageCircle,
-  Clock,
-} from "lucide-react";
-
 const ContactSection = () => {
   const [submitted, setSubmitted] = useState(false);
 
@@ -117,53 +109,6 @@ const ContactSection = () => {
 
           {/* Contact Info */}
           <div className="space-y-6">
-            <Card>
-              <CardContent className="p-6">
-                <div className="flex items-center gap-4 mb-4">
-                  <Phone className="h-6 w-6 text-primary" />
-                  <div>
-                    <h3 className="font-semibold text-foreground">Phone</h3>
-                    <p className="text-muted-foreground">+254 781 091551</p>
-                  </div>
-                </div>
-
-                <div className="flex items-center gap-4 mb-4">
-                  <Mail className="h-6 w-6 text-primary" />
-                  <div>
-                    <h3 className="font-semibold text-foreground">Email</h3>
-                    <p className="text-muted-foreground">bilalwaterdrillingcompany@gmail.com</p>
-                  </div>
-                </div>
-
-                <div className="flex items-center gap-4 mb-6">
-                  <MapPin className="h-6 w-6 text-primary" />
-                  <div>
-                    <h3 className="font-semibold text-foreground">Office</h3>
-                    <p className="text-muted-foreground">Nairobi, Kenya</p>
-                  </div>
-                </div>
-
-                <div className="flex items-center gap-4 mb-6">
-                  <Clock className="h-6 w-6 text-primary" />
-                  <div>
-                    <h3 className="font-semibold text-foreground">Working Hours</h3>
-                    <p className="text-muted-foreground">Always Open</p>
-                  </div>
-                </div>
-
-                <a
-                  href="https://wa.me/254781091551"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <Button className="w-full bg-green-600 hover:bg-green-700 text-white">
-                    <MessageCircle className="mr-2 h-4 w-4" />
-                    WhatsApp Us Now
-                  </Button>
-                </a>
-              </CardContent>
-            </Card>
-
             {/* Service Areas */}
             <Card>
               <CardHeader>

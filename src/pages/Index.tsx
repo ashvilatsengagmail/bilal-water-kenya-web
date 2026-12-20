@@ -7,6 +7,7 @@ import WhyChooseUsSection from "@/components/WhyChooseUsSection";
 import TestimonialsSection from "@/components/TestimonialsSection";
 import ContactSection from "@/components/ContactSection";
 import Footer from "@/components/Footer";
+import { MessageCircle } from "lucide-react";
 
 const Index = () => {
   return (
@@ -32,6 +33,16 @@ const Index = () => {
         <ContactSection />
       </div>
       <Footer />
+      <a
+        href="https://wa.me/254781091551"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Chat with us on WhatsApp"
+        className="fixed bottom-5 right-5 z-50 inline-flex items-center gap-2 rounded-full bg-green-600 px-5 py-3 font-semibold text-white shadow-lg transition-colors hover:bg-green-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-green-700 focus-visible:ring-offset-2"
+      >
+        <MessageCircle aria-hidden="true" className="h-5 w-5" />
+        <span>WhatsApp</span>
+      </a>
     </div>
   );
 };
